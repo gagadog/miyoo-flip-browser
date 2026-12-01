@@ -1,0 +1,7 @@
+{
+  "label": "浏览器",
+  "icon": "icon.png",
+  "iconsel": "icon.png",
+  "launch": "launch.sh",
+  "description": "网页浏览器"
+}

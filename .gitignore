@@ -1,0 +1,18 @@
+# runtime / build outputs
+runtime/
+dist/
+release/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.log
+__pycache__/
+*.pyc
+*.pyo
+
+# local, user-specific settings
+qtbrowser/settings.json
+
+# test output
+*.raw

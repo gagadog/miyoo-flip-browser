@@ -1,0 +1,18 @@
+{
+  "home": "https://www.baidu.com",
+  "swap_mb": 0,
+  "lang": "zh",
+  "mouse_speed": 1.0,
+  "scroll_speed": 1.0,
+  "proxy": {
+    "type": "none",
+    "host": "",
+    "port": 0
+  },
+  "bookmarks": [
+    { "title": "百度", "url": "https://www.baidu.com" },
+    { "title": "Bing", "url": "https://www.bing.com" },
+    { "title": "维基", "url": "https://zh.wikipedia.org" },
+    { "title": "本地主页", "url": "file:///mnt/SDCARD/Roms/HTML/index.html" }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "HTML",
+  "icon": "ic-HTML.png",
+  "background": "bg.png",
+  "themecolor": "FFFFFF",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/HTML",
+  "imgpath": "../../Imgs/HTML",
+  "useswap": 0,
+  "shortname": 0
+}

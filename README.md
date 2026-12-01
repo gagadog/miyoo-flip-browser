@@ -132,7 +132,7 @@ Qt WebEngine + 自写外壳，放在 SD 卡的 `App` 目录里，从原版 UI �
 
 ### 安装
 
-1. 从 [Releases](../../releases) 下载 `MiyooFlip-Browser-SD.zip`
+1. 从 [Releases](https://github.com/gagadog/miyoo-flip-browser/releases) 下载 `MiyooFlip-Browser-SD.zip`
 2. 解压，把 `App`、`Emu`、`Roms` 三个文件夹拖到 SD 卡根目录（合并）
 3. 重启设备（或重新进入主界面，让 MainUI 重新扫描 App）
 4. App 列表点「浏览器」；Emu 列表里会多一个「HTML」
